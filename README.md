@@ -255,7 +255,7 @@ wrangler secret put FORWARD_COPY_TO
 Example secret value:
 
 ```text
-bot@bot.alexpitcher.co.uk,15pitchera@gmail.com
+bot@bot.alexpitcher.co.uk,you@example.com
 ```
 
 Deploy:
